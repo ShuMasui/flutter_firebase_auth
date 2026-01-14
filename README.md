@@ -1,16 +1,22 @@
-# flutter_firebase_auth
+# フォルダ構成
+```
+lib
+├── firebase_options.dart
+├── main.dart
+├── models
+│   └── app_user.dart
+├── providers
+│   └── auth_providers.dart
+├── repositories
+│   ├── auth_repository.dart
+│   └── auth_repository_firebase.dart
+├── routes
+│   └── routes.dart
+├── viewmodels
+│   └── auth_viewmodel.dart
+└── views
+    ├── home_screen.dart
+    └── login_screen.dart
 
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+7 directories, 10 files
+```
